@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Advanced Search</title>
+    <style>
+        body{
+            background-color: #202124;
+            font-family: Arial, sans-serif;
+        }
+        .nav {
+            position: absolute;
+            top: 10px;
+            right: 20px;
+        }
+        .nav a{
+            color: #8ab4f8;
+            text-decoration: none;
+        }
+        .nav a:hover{
+            text-decoration: underline;
+        }
+        .center{
+            min-height: 100vh;
+            display: flex;
+            align-items: flex-start;
+            padding: 5%;
+        }
+        .center form {
+            width: 50%;
+            max-width: 900px;       
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+        }
+        .center form div {
+            display: flex;               
+            align-items: center;         
+            gap: 10px;               
+        }
+        label {
+            min-width: 170px;
+            color: #e8eaed;
+            font-size: 14px;
+            margin-bottom: 20px;
+            padding-top: 15px;
+        }
+        input[type="text"]{
+            flex: 1;
+            min-width: 0;
+            padding: 10px;
+            font-size: 16px;
+            background-color: #4d5156;
+            border-radius: 4px;
+            border: 1px solid transparent;
+            color: #e8eaed;
+        }
+        input[type="text"]:focus{
+            outline: none;
+            border: 1px solid #8ab4f8;
+            box-shadow: 0 0 0 1px #8ab4f8;
+        }
+        .searchbutton{
+            background-color: #8ab4f8;
+            font-family: Google Sans, Arial, sans-serif;
+            border-radius: 8px;
+            border: 1px solid transparent;
+            color:#202124;
+            font-size: 14px;
+            font-weight: 400;
+            margin: 11px 4px;
+            padding: 0 16px;
+            height: 36px;
+            min-width: 54px;
+            text-align: center;
+            cursor: pointer;
+        }
+        .searchbutton:hover{
+            border: 1px solid #5f6368;
+            outline: none;
+            background-color: #aecbfa;
+        }
+        .button-container{
+            display: flex;
+            justify-content: flex-end;
+            padding-top: 10px;
+        }
+        @media (max-width: 600px) {
+            .center {
+                padding: 20px;
+            }
+            label {
+                min-width: 120px;
+                font-size: 13px;
+            }
+            input[type="text"] {
+                font-size: 14px;
+                padding: 8px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="nav">
+        <a href="index.html">Back to Google Search</a>
+    </div>
+     <div class="center">
+    <form action="https://www.google.com/search" method="GET">
+      <span style="color:#e8eaed; font-size:16px;">Find pages with...</span>
+
+      <div>
+        <label>All these words:</label>
+        <div>
+          <input type="text" name="as_q" placeholder="e.g. apple orange banana">
+        </div>
+      </div>
+
+      <div>
+        <label>This exact word or phrase:</label>
+        <div>
+          <input type="text" name="as_epq" placeholder="e.g. 'artificial intelligence'">
+        </div>
+      </div>
+
+      <div>
+        <label>Any of these words:</label>
+        <div>
+          <input type="text" name="as_oq" placeholder="e.g. AI ML robotics">
+        </div>
+      </div>
+
+      <div>
+        <label>None of these words:</label>
+        <div>
+          <input type="text" name="as_eq" placeholder="e.g. fruit vegetable">
+        </div>
+      </div>
+
+      <div class="button-container">
+        <input type="submit" value="Advanced Search" class="searchbutton">
+      </div>
+    </form>
+  </div>
+</body>
+</html>

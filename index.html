@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Google Search</title>
+    <style>
+        body{
+            background-color: #202124;
+            font-family: Arial, sans-serif;
+            
+            
+
+        }
+        .nav {
+            position: absolute;
+            top: 10px;
+            right: 20px;
+            
+        }
+        .nav a{
+            color: #8ab4f8;
+            text-decoration: none;
+        }
+
+        .nav a:hover{
+            text-decoration: underline;
+        }
+        .center{
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+        }
+        .center form {
+        width: 100%;
+        max-width: 10000px;       
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        }
+        .buttons{
+            display: flex;
+            justify-content: center;
+            gap: 10px;
+        }
+        .searchbox{
+            width: 50%;
+            padding: 10px;
+            font-size: 16px;
+            background-color: #4d5156;
+            border-radius: 26px;
+            border: 1px solid transparent;
+            color: #e8eaed;
+            padding-left: 50px;
+        }
+        .searchbox:hover{
+                background: #5f6368;
+                box-shadow: none;
+                border: 1px solid transparent;
+                
+        }
+        .searchbox:focus{
+            outline: none;
+            border: 1px solid #8ab4f8;
+            box-shadow: 0 0 0 1px #8ab4f8;
+        }
+        .searchbutton, .luckybutton{
+            font-size: 16px;
+            background-color: #303134;
+            font-family: Google Sans, Arial, sans-serif;
+            border-radius: 8px;
+            border: 1px solid transparent;
+            color: #e8eaed;
+            font-optical-sizing: none;
+            font-size: 14px;
+            font-weight: 400;
+            margin: 11px 4px;
+            padding: 0 16px;
+            height: 36px;
+            min-width: 54px;
+            text-align: center;
+            cursor: pointer;
+        }
+        .luckybutton:hover , .searchbutton:hover{
+            border: 1px solid #5f6368;
+            outline: none;
+            background-color: #3c4043;
+        }
+    </style>
+</head>
+<body>
+    <div class="nav">
+        <a href="images.html">Image Search</a>&nbsp;|&nbsp;
+        <a href="advanced.html">Advanced Search</a>
+    </div>
+
+    <div class="center">
+        <form action="https://www.google.com/search" method="GET">
+            <input type="text" name="q" class="searchbox" placeholder="Search Google"><br>
+            <div class="buttons">
+
+                <input type="submit" value="Google Search" class="searchbutton">
+                <input type="submit" value="I'm Feeling Lucky" name="btnI" class="luckybutton">
+            </div>
+        </form>
+    </div>
+    
+</body>
+</html>
